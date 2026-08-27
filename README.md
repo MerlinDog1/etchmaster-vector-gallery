@@ -1,6 +1,6 @@
 # EtchMaster vector gallery
 
-Eight original high-resolution SVG exports collected for review and download. The vectors are published unchanged; the WebP files are lightweight previews only.
+Nine original high-resolution SVG exports collected for review and download. The vectors are published unchanged; the WebP files are lightweight previews only.
 
 [Open the gallery](https://merlindog1.github.io/etchmaster-vector-gallery/)
 
@@ -17,6 +17,7 @@ Eight original high-resolution SVG exports collected for review and download. Th
 <p>
   <a href="vectors/etchmaster-vector-44.svg"><img src="previews/etchmaster-vector-44.webp" width="290" alt="EtchMaster vector 44"></a>
   <a href="vectors/etchmaster-vector-45.svg"><img src="previews/etchmaster-vector-45.webp" width="290" alt="EtchMaster vector 45"></a>
+  <a href="vectors/etchmaster-vector-47.svg"><img src="previews/etchmaster-vector-47.webp" width="290" alt="EtchMaster vector 47"></a>
 </p>
 
 ## Downloads
@@ -29,6 +30,7 @@ Eight original high-resolution SVG exports collected for review and download. Th
 - [Vector 43](vectors/etchmaster-vector-43.svg)
 - [Vector 44](vectors/etchmaster-vector-44.svg)
 - [Vector 45](vectors/etchmaster-vector-45.svg)
+- [Vector 47](vectors/etchmaster-vector-47.svg)
 
 Checksums are recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt). Vectors 36 and 37 are retained as supplied even though their contents are byte-for-byte identical.
 
